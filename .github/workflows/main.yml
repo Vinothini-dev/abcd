@@ -1,0 +1,26 @@
+name: Legit Security Check
+
+on:
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  legit_secret_scan:
+    name: Legit secret scan
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Legit CLI secret scan
+        uses: LegitSecurity/legit-cli-action@main  # pin to a commit SHA
+        with:
+          token: ${{ secrets.LEGIT_API_TOKEN }}
+          from: ${{ github.event.pull_request.base.sha }}
+          to: ${{ github.event.pull_request.head.sha }}
