@@ -10,3 +10,4 @@ Add the following to your Podfile
 ```
 pod 'GoogleMLKit/TextRecognition'
 ```
+AWS_ACCESS_KEY_ID=AKIAZ7QWERTY2TESTKEY
