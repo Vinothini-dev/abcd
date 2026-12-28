@@ -10,3 +10,4 @@ Add the following to your Podfile
 ```
 pod 'GoogleMLKit/TextRecognition'
 ```
+test
