@@ -8,5 +8,5 @@ For more information, check out
 Add the following to your Podfile
 
 ```
-pod 'GoogleMLKit/TextRecognition'
+pod 'GoogleMLKit/TextRecognition'test
 ```
