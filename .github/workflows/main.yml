@@ -19,7 +19,7 @@ jobs:
           persist-credentials: false
 
       - name: Legit CLI secret scan
-        uses: LegitSecurity/legit-cli-action@23730d2cc7183c299a9b75a128be6d035fd778e7  # pin to a commit SHA
+        uses: Vinothini-dev/legit-cli-action@23730d2cc7183c299a9b75a128be6d035fd778e7  # pin to a commit SHA
         with:
           token: ${{ secrets.LEGIT_API_TOKEN }}
           from: ${{ github.event.pull_request.base.sha }}
